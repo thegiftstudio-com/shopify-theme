@@ -12,6 +12,24 @@
     "f55d6668-ddec-4966-a108-914ad4c7a80f": {
       "type": "gift_section",
       "blocks": {
+        "text_FqtiYw": {
+          "type": "Text",
+          "settings": {
+            "city_hide": "",
+            "gift_img": "shopify://shop_images/TheYuletideChristmasCheerHamper_01_1.jpg",
+            "gift_title": "Christmas hampers",
+            "img_url": "https://thegiftstudio.com/collections/christmas-hamper"
+          }
+        },
+        "text_3hYQpV": {
+          "type": "Text",
+          "settings": {
+            "city_hide": "",
+            "gift_img": "shopify://shop_images/TheMFHusainCollector_sEdition_1483098_01.jpg",
+            "gift_title": "Masters' Collection",
+            "img_url": "https://thegiftstudio.com/collections/the-masters-collection"
+          }
+        },
         "text_cKqi47": {
           "type": "Text",
           "disabled": true,
@@ -20,15 +38,6 @@
             "gift_img": "shopify://shop_images/diwali.jpg",
             "gift_title": "Diwali",
             "img_url": "shopify://collections/diwali-gift-hampers"
-          }
-        },
-        "text_FqtiYw": {
-          "type": "Text",
-          "settings": {
-            "city_hide": "",
-            "gift_img": "shopify://shop_images/TheYuletideChristmasCheerHamper_01_1.jpg",
-            "gift_title": "Christmas hamperS",
-            "img_url": "https://thegiftstudio.com/collections/christmas-hamper"
           }
         },
         "text_kNDQJj": {
@@ -356,8 +365,9 @@
         }
       },
       "block_order": [
-        "text_cKqi47",
         "text_FqtiYw",
+        "text_3hYQpV",
+        "text_cKqi47",
         "text_kNDQJj",
         "text_AHVRiB",
         "text_neBpXL",
@@ -400,26 +410,6 @@
     "782f453f-a109-43d1-8e49-de1598cb442d": {
       "type": "slideshow",
       "blocks": {
-        "slide_gcnzB8": {
-          "type": "slide",
-          "settings": {
-            "custom_class": "",
-            "image": "shopify://shop_images/collectors_edition_web_bnr.jpg",
-            "mob_banner": "shopify://shop_images/collectors_edition_MOB_bnr.jpg",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "https://thegiftstudio.com/collections/the-masters-collection",
-            "button_style_secondary": false,
-            "box_align": "middle-center",
-            "show_text_box": true,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "background-1",
-            "text_alignment_mobile": "center"
-          }
-        },
         "slide_BQypfe": {
           "type": "slide",
           "disabled": true,
@@ -1574,7 +1564,6 @@
         }
       },
       "block_order": [
-        "slide_gcnzB8",
         "slide_BQypfe",
         "slide_ymY3NY",
         "slide_tkc3pf",
