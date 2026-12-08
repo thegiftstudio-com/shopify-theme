@@ -21,6 +21,15 @@
             "img_url": "https://thegiftstudio.com/collections/christmas-hamper"
           }
         },
+        "text_TcC3GA": {
+          "type": "Text",
+          "settings": {
+            "city_hide": "",
+            "gift_img": "shopify://shop_images/TheMFHusainCollector_sEdition_1483098_01.jpg",
+            "gift_title": "Masters' Collection",
+            "img_url": "https://thegiftstudio.com/collections/the-masters-collection"
+          }
+        },
         "text_3hYQpV": {
           "type": "Text",
           "disabled": true,
@@ -367,6 +376,7 @@
       },
       "block_order": [
         "text_FqtiYw",
+        "text_TcC3GA",
         "text_3hYQpV",
         "text_cKqi47",
         "text_kNDQJj",
