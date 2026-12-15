@@ -20,10 +20,10 @@
     "98710fad-8f77-450c-87af-701ba8977815": {
       "type": "banner-mothersday",
       "settings": {
-        "custom_class": "hide_roi",
+        "custom_class": "",
         "image": "shopify://shop_images/1920_x_533_mothers_day_banner_1.jpg",
         "mob_banner": "shopify://shop_images/1920_x_533_mothers_day_banner_1_1c1798b0-c74b-497c-bf41-bceb5ce2b289.jpg",
-        "banner_link": "https://thegiftstudio.com/pages/hamper-collections?bundle_id=1025",
+        "banner_link": "",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
         "desktop_content_position": "middle-center",
