@@ -17,8 +17,31 @@
         "color_scheme": "background-1"
       }
     },
+    "image_banner_KVNHby": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom_class": "",
+        "image": "shopify://shop_images/Zrali-final.gif",
+        "mob_banner": "shopify://shop_images/Zrali-final.gif",
+        "banner_link": "",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false,
+        "page_width": false,
+        "margin_top": 36,
+        "margin_bottom": 36
+      }
+    },
     "98710fad-8f77-450c-87af-701ba8977815": {
       "type": "banner-mothersday",
+      "disabled": true,
       "settings": {
         "custom_class": "",
         "image": "shopify://shop_images/1920_x_533_mothers_day_banner_1.jpg",
@@ -160,6 +183,7 @@
   },
   "order": [
     "banner",
+    "image_banner_KVNHby",
     "98710fad-8f77-450c-87af-701ba8977815",
     "pill_filter_xwF9cK",
     "product-grid",
