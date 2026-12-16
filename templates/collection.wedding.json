@@ -11,6 +11,7 @@
   "sections": {
     "banner": {
       "type": "main-collection-banner",
+      "disabled": true,
       "settings": {
         "show_collection_description": false,
         "show_collection_image": true,
@@ -287,6 +288,7 @@
     },
     "a7f476ab-0703-424a-86af-c55bfcfbfee2": {
       "type": "custom-liquid",
+      "disabled": true,
       "settings": {
         "custom_liquid": "{% render 'wedding_form' %}",
         "color_scheme": "background-1",
