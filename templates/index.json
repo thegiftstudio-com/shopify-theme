@@ -2986,8 +2986,8 @@
       ],
       "settings": {
         "custom_class": "wedding_gift_section",
-        "image": "shopify://shop_images/Wedding_Collection.jpg",
-        "mob_img": "shopify://shop_images/Wedding_Collection.jpg",
+        "image": "shopify://shop_images/gift-box-animation_under-500KB.gif",
+        "mob_img": "shopify://shop_images/gift-box-animation_under-500KB.gif",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
