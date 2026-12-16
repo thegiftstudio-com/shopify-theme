@@ -2975,7 +2975,7 @@
           "type": "button",
           "settings": {
             "button_label": "Wedding Gifts",
-            "button_link": "shopify://collections/curated-hamper-wedding"
+            "button_link": "shopify://collections/wedding-page"
           }
         }
       },
