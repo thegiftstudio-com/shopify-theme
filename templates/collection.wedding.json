@@ -350,7 +350,7 @@
         "logo": "shopify://shop_images/TGS_logo.jpg",
         "brand_text": "The Gift Studio",
         "form_title": "Send an enquiry or reach out to us directly",
-        "show_price_quantity": false,
+        "show_price_quantity": true,
         "hide_placeholders": true,
         "card_opacity": 55,
         "field_opacity": 70,
