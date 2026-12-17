@@ -23,11 +23,11 @@
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "custom_class": "",
-        "image": "shopify://shop_images/Zrali-final.gif",
-        "mob_banner": "shopify://shop_images/Zrali-final.gif",
+        "image": "shopify://shop_images/christmas_web_BNR__1.jpg",
+        "mob_banner": "shopify://shop_images/image_-_2026-12-16T100824.895.png",
         "banner_link": "",
         "image_overlay_opacity": 0,
-        "image_height": "medium",
+        "image_height": "adapt",
         "desktop_content_position": "middle-center",
         "show_text_box": false,
         "desktop_content_alignment": "center",
@@ -36,8 +36,8 @@
         "stack_images_on_mobile": true,
         "show_text_below": false,
         "page_width": false,
-        "margin_top": 36,
-        "margin_bottom": 36
+        "margin_top": 4,
+        "margin_bottom": 4
       }
     },
     "98710fad-8f77-450c-87af-701ba8977815": {
