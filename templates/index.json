@@ -464,6 +464,7 @@
         },
         "slide_ymY3NY": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "custom_class": "",
             "image": "shopify://shop_images/christmas_web_BNR.jpg",
