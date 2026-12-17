@@ -317,9 +317,7 @@
     },
     "enquiry_glass_form_hFwxGV": {
       "type": "enquiry_glass_form",
-      "custom_css": [
-        ".tgs-enq__hero{display:none;}"
-      ],
+      "custom_css": [],
       "name": "Enquiry Form (Glass)",
       "settings": {
         "submission_source": "Wedding Gifting",
