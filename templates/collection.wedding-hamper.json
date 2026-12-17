@@ -22,7 +22,7 @@
       "type": "image-banner",
       "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "custom_class": "",
+        "custom_class": "page-width",
         "image": "shopify://shop_images/christmas_web_BNR__1.jpg",
         "mob_banner": "shopify://shop_images/image_-_2026-12-16T100824.895.png",
         "banner_link": "",
