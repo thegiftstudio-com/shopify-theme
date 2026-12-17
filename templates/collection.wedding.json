@@ -326,7 +326,7 @@
         "bg_image_desktop": "shopify://shop_images/wedding-form-BG-desktop.png",
         "bg_image_mobile": "shopify://shop_images/wedding-form-BG-mobile.png",
         "desktop_image_position": "center center",
-        "overlay_opacity": 0,
+        "overlay_opacity": 50,
         "section_bg": "#ffffff",
         "show_topbar": true,
         "button_1_text": "Download Catalogue",
