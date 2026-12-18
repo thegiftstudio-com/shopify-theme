@@ -11,6 +11,7 @@
   "sections": {
     "banner": {
       "type": "main-collection-banner",
+      "disabled": true,
       "settings": {
         "show_collection_description": false,
         "show_collection_image": false,
@@ -19,6 +20,20 @@
     },
     "image_banner_KVNHby": {
       "type": "image-banner",
+      "blocks": {
+        "heading_YqViF3": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "img_logo": "",
+            "heading": "Wedding Gift Hamper",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_YqViF3"
+      ],
       "custom_css": [
         ".banner.page-width {max-width: 1200px !important; width: calc(100% - 100px) !important; margin-left: auto !important; margin-right: auto !important; padding-left: 0 !important; padding-right: 0 !important; overflow: hidden;}",
         ".banner.page-width .banner__media {left: 0 !important; right: 0 !important; width: 100% !important;}",
@@ -32,10 +47,10 @@
         "banner_link": "",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
-        "desktop_content_position": "middle-center",
+        "desktop_content_position": "middle-left",
         "show_text_box": false,
         "desktop_content_alignment": "center",
-        "color_scheme": "background-1",
+        "color_scheme": "accent-1",
         "mobile_content_alignment": "center",
         "stack_images_on_mobile": true,
         "show_text_below": false,
