@@ -21,7 +21,9 @@
     "image_banner_KVNHby": {
       "type": "image-banner",
       "custom_css": [
-        ".page-width {padding: 0 5rem;}"
+        ".banner.page-width {max-width: 1300px; margin-left: auto !important; margin-right: auto !important; padding-left: 0 !important; padding-right: 0 !important; width: calc(100% - 100px); overflow: hidden;}",
+        ".banner.page-width .banner__media {left: 0; right: 0; width: 100% !important;}",
+        "@media screen and (max-width: 749px) {.banner.page-width {width: calc(100% - 30px); }}"
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
