@@ -372,7 +372,7 @@
         {%- endif -%}
 
         <div class="tgs-enq__form" data-show-extra="{{ section.settings.show_price_quantity }}">
-          {% render 'corporate_native_form' %}
+          {% render 'corporate_native_form', submission_source: section.settings.submission_source, tracking_event: section.settings.tracking_event, thank_you_url: section.settings.thank_you_url, success_message: section.settings.success_message %}
         </div>
 
         {%- if section.settings.contact_label != blank or section.settings.contact_email != blank or section.settings.phone_1 != blank -%}
@@ -448,6 +448,11 @@
   "tag": "div",
   "class": "section-tgs-enquiry-glass",
   "settings": [
+    { "type": "header", "content": "Form submission and tracking" },
+    { "type": "text", "id": "submission_source", "label": "Submission source", "default": "Corporate Gifting", "info": "Sent as submission_source with every enquiry, e.g. Corporate Gifting or Wedding." },
+    { "type": "select", "id": "tracking_event", "label": "Analytics event", "default": "default", "options": [ { "value": "default", "label": "form_filled only (current)" }, { "value": "concierge", "label": "Corporate: form_filled + concierge_form_filled" }, { "value": "wedding", "label": "Wedding: wedding_form_filled" } ] },
+    { "type": "text", "id": "thank_you_url", "label": "Thank-you page URL", "default": "/pages/corporate-gifting-thank-you", "info": "Redirect after a successful enquiry. Leave blank to show the success message on the page instead." },
+    { "type": "text", "id": "success_message", "label": "Success message (when no thank-you URL)", "default": "Thank you! Your enquiry has been received. Our team will get in touch with you shortly." },
     { "type": "header", "content": "Background" },
     { "type": "image_picker", "id": "bg_image_desktop", "label": "Background image (desktop)", "info": "Recommended 2560 × 1600 px. Used on desktop & iPad landscape." },
     { "type": "image_picker", "id": "bg_image_mobile", "label": "Background image (mobile / tablet)", "info": "Recommended 1080 × 1500 px or taller. Falls back to desktop image." },

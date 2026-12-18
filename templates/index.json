@@ -2976,7 +2976,7 @@
           "type": "button",
           "settings": {
             "button_label": "Wedding Gifts",
-            "button_link": "shopify://collections/curated-hamper-wedding"
+            "button_link": "shopify://collections/wedding-page"
           }
         }
       },
@@ -2987,8 +2987,8 @@
       ],
       "settings": {
         "custom_class": "wedding_gift_section",
-        "image": "shopify://shop_images/Wedding_Collection.jpg",
-        "mob_img": "shopify://shop_images/Wedding_Collection.jpg",
+        "image": "shopify://shop_images/magnific_animate-the-bride-and-groom-gently-holding-hands_5jtjzyuKxe_1.gif",
+        "mob_img": "shopify://shop_images/magnific_animate-the-bride-and-groom-gently-holding-hands_5jtjzyuKxe_1.gif",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",

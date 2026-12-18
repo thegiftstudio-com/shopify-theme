@@ -11,6 +11,7 @@
   "sections": {
     "banner": {
       "type": "main-collection-banner",
+      "disabled": true,
       "settings": {
         "show_collection_description": false,
         "show_collection_image": true,
@@ -287,6 +288,7 @@
     },
     "a7f476ab-0703-424a-86af-c55bfcfbfee2": {
       "type": "custom-liquid",
+      "disabled": true,
       "settings": {
         "custom_liquid": "{% render 'wedding_form' %}",
         "color_scheme": "background-1",
@@ -312,6 +314,64 @@
         "padding_top": 0,
         "padding_bottom": 36
       }
+    },
+    "enquiry_glass_form_hFwxGV": {
+      "type": "enquiry_glass_form",
+      "custom_css": [
+        ".tgs-enq__eyebrow {display: none;}"
+      ],
+      "name": "Enquiry Form (Glass)",
+      "settings": {
+        "submission_source": "Wedding Gifting",
+        "tracking_event": "wedding",
+        "thank_you_url": "",
+        "success_message": "Thank you! Your enquiry has been received. Our team will get in touch with you shortly.",
+        "bg_image_desktop": "shopify://shop_images/wedding-form-BG-desktop.png",
+        "bg_image_mobile": "shopify://shop_images/wedding-form-BG-mobile.png",
+        "desktop_image_position": "center center",
+        "overlay_opacity": 0,
+        "section_bg": "#ffffff",
+        "show_topbar": true,
+        "button_1_text": "Download Catalogue",
+        "button_1_link": "https://cdn.shopify.com/s/files/1/0689/3014/2515/files/Wedding_Brochure.pdf?v=1797510643",
+        "catalogue_filename": "Wedding_Catalogue.pdf",
+        "button_2_text": "",
+        "button_2_link": "",
+        "buttons_align_desktop": "flex-end",
+        "buttons_align_mobile": "flex-end",
+        "heading_image_width_desktop": 420,
+        "heading_image_width_mobile": 65,
+        "eyebrow": "a",
+        "heading_line_1": "",
+        "heading_line_2": "",
+        "hero_text_color": "#fff6e6",
+        "eyebrow_color": "#fff6e6",
+        "heading_size_desktop": 40,
+        "heading_size_mobile": 24,
+        "heading_font": "playfair_display_n4",
+        "body_font": "montserrat_n5",
+        "logo": "shopify://shop_images/TGS_logo.jpg",
+        "brand_text": "The Gift Studio",
+        "form_title": "Send an enquiry or reach out to us directly",
+        "show_price_quantity": true,
+        "hide_placeholders": false,
+        "card_opacity": 55,
+        "field_opacity": 70,
+        "card_text_color": "#2b2b2b",
+        "button_bg": "#2b2b2b",
+        "button_text_color": "#ffffff",
+        "contact_label": "For any further queries",
+        "contact_email": "contact@thegiftstudio.com",
+        "phone_1": "+91-86938-65405",
+        "phone_2": "+91-75062-10892",
+        "link_color": "#2747c9",
+        "content_width": "page",
+        "desktop_layout": "form_right",
+        "desktop_min_height": 900,
+        "padding_top": 88,
+        "padding_bottom": 60,
+        "mobile_image_gap": 50
+      }
     }
   },
   "order": [
@@ -323,6 +383,7 @@
     "banner_mothersday_jMJ3hH",
     "68e40dee-3213-40ea-b061-79831acf8d6e",
     "a7f476ab-0703-424a-86af-c55bfcfbfee2",
-    "product-grid"
+    "product-grid",
+    "enquiry_glass_form_hFwxGV"
   ]
 }

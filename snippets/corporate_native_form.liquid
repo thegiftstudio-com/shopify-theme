@@ -143,6 +143,16 @@
   </style>
 
 
+{%- liquid
+  assign enq_source = submission_source | default: 'Corporate Gifting'
+  assign enq_tracking = tracking_event | default: 'default'
+  if thank_you_url == nil
+    assign enq_thank_you = 'https://thegiftstudio.com/pages/corporate-gifting-thank-you'
+  else
+    assign enq_thank_you = thank_you_url
+  endif
+  assign enq_success = success_message | default: 'Thank you! Your enquiry has been received. Our team will get in touch with you shortly.'
+-%}
 <script>
   document.getElementById('corporate-gifting-form').addEventListener('submit', function (e) {
     e.preventDefault(); // Prevent default form submission
@@ -232,7 +242,8 @@
       quantity: formData['quantity'],
       message: formData['message'],
       hmac:hmac,
-      time:time
+      time:time,
+      submission_source: {{ enq_source | json }}
     };
 
 // Send data to API
@@ -249,13 +260,40 @@ fetch('https://tgs.velsof.com/add_form_data_to_spreadsheet', {
   if (ok && body.status) {
     //  Success Handling
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: "form_filled",
-      formData: payload
-    });
-    setTimeout(() => {
-      window.location.href = "https://thegiftstudio.com/pages/corporate-gifting-thank-you";
-    }, 500);
+    // Page-specific events: matches the old Hulk form events (theme.liquid -> gtm-functions).
+    var enqTracking = {{ enq_tracking | json }};
+    if (enqTracking === 'wedding') {
+      window.dataLayer.push({
+        event: 'wedding_form_filled',
+        wedding_form_data: { name: payload.name, email: payload.email, phoneNumber: payload.phone, city: payload.city, estimatedQuantity: payload.quantity, budget: payload.price_range, enquiryDetails: payload.message }
+      });
+    } else {
+      window.dataLayer.push({ event: "form_filled", formData: payload });
+      if (enqTracking === 'concierge') {
+        window.dataLayer.push({
+          event: 'concierge_form_filled',
+          concierge_form_data: { name: payload.name, email: payload.email, phoneNumber: payload.phone, city: payload.city, enquiryDetails: payload.message, priceRange: payload.price_range, quantity: payload.quantity }
+        });
+      }
+    }
+    var enqThankYou = {{ enq_thank_you | json }};
+    if (enqThankYou) {
+      setTimeout(() => {
+        window.location.href = enqThankYou;
+      }, 500);
+    } else {
+      var enqForm = document.getElementById('corporate-gifting-form');
+      enqForm.reset();
+      var enqMsg = document.getElementById('corporate-gifting-form-success');
+      if (!enqMsg) {
+        enqMsg = document.createElement('p');
+        enqMsg.id = 'corporate-gifting-form-success';
+        enqMsg.setAttribute('role', 'status');
+        enqMsg.style.marginTop = '12px';
+        enqForm.appendChild(enqMsg);
+      }
+      enqMsg.textContent = {{ enq_success | json }};
+    }
   } else {
     const errorMessage = body.message || "There was a problem submitting your enquiry. Please try again.";
     alert(errorMessage);
