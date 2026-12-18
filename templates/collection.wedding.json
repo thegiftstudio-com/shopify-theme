@@ -354,6 +354,7 @@
         "brand_text": "The Gift Studio",
         "form_title": "Send an enquiry or reach out to us directly",
         "show_price_quantity": true,
+        "price_options": "₹1,000–₹5,000\n₹5,000–₹15,000\n₹15,000 and above",
         "hide_placeholders": false,
         "card_opacity": 55,
         "field_opacity": 70,
