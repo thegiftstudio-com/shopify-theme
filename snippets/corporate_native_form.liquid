@@ -37,11 +37,10 @@
   <div class="form-row">
     <div class="form-group">
       <label for="price_range">Price Range*</label>
+      {%- assign price_list = price_options | default: '₹1,000–₹3,000|₹3,000–₹7,000|₹7,000 and above' | newline_to_br | replace: '<br />', '|' | split: '|' -%}
       <select id="price_range" name="contact[price_range]">
         <option value="">Select price range</option>
-        <option value="₹1,000–₹3,000">₹1,000–₹3,000</option>
-        <option value="₹3,000–₹7,000">₹3,000–₹7,000</option>
-        <option value="₹7,000 and above">₹7,000 and above</option>
+        {%- for opt in price_list -%}{%- assign opt_clean = opt | strip -%}{%- if opt_clean != blank -%}<option value="{{ opt_clean | escape }}">{{ opt_clean }}</option>{%- endif -%}{%- endfor -%}}
       </select>
       <div id="price_range_error" class="error"></div>
     </div>

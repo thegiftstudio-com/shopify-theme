@@ -20,11 +20,16 @@
     },
     "image_banner_KVNHby": {
       "type": "image-banner",
+      "custom_css": [
+        ".banner.page-width {max-width: 1200px !important; width: calc(100% - 100px) !important; margin-left: auto !important; margin-right: auto !important; padding-left: 0 !important; padding-right: 0 !important; overflow: hidden;}",
+        ".banner.page-width .banner__media {left: 0 !important; right: 0 !important; width: 100% !important;}",
+        "@media screen and (max-width: 749px) {.banner.page-width {width: calc(100% - 30px) !important; }}"
+      ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "custom_class": "page-width",
-        "image": "shopify://shop_images/christmas_web_BNR__1.jpg",
-        "mob_banner": "shopify://shop_images/image_-_2026-12-16T100824.895.png",
+        "image": "shopify://shop_images/wedding_gifting_1.gif",
+        "mob_banner": "shopify://shop_images/Wedding_Collection_Mobile_1.gif",
         "banner_link": "",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
