@@ -372,7 +372,7 @@
         {%- endif -%}
 
         <div class="tgs-enq__form" data-show-extra="{{ section.settings.show_price_quantity }}">
-          {% render 'corporate_native_form', submission_source: section.settings.submission_source, tracking_event: section.settings.tracking_event, thank_you_url: section.settings.thank_you_url, success_message: section.settings.success_message %}
+          {% render 'corporate_native_form', submission_source: section.settings.submission_source, tracking_event: section.settings.tracking_event, thank_you_url: section.settings.thank_you_url, success_message: section.settings.success_message, price_options: section.settings.price_options %}
         </div>
 
         {%- if section.settings.contact_label != blank or section.settings.contact_email != blank or section.settings.phone_1 != blank -%}
@@ -513,6 +513,7 @@
     { "type": "text", "id": "brand_text", "label": "Brand name", "default": "The Gift Studio" },
     { "type": "text", "id": "form_title", "label": "Form title", "default": "Send an enquiry or reach out to us directly" },
     { "type": "checkbox", "id": "show_price_quantity", "label": "Show price range & quantity fields", "default": false },
+    { "type": "textarea", "id": "price_options", "label": "Price range options (one per line)", "info": "Leave empty to use the default price ranges", "default": "₹1,000–₹3,000\n₹3,000–₹7,000\n₹7,000 and above" },
     { "type": "checkbox", "id": "hide_placeholders", "label": "Hide field placeholders", "default": true },
     { "type": "range", "id": "card_opacity", "label": "Card transparency (white)", "min": 10, "max": 100, "step": 5, "unit": "%", "default": 55 },
     { "type": "range", "id": "field_opacity", "label": "Field transparency (white)", "min": 20, "max": 100, "step": 5, "unit": "%", "default": 70 },
