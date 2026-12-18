@@ -23,8 +23,8 @@
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "custom_class": "page-width",
-        "image": "shopify://shop_images/christmas_web_BNR__1.jpg",
-        "mob_banner": "shopify://shop_images/image_-_2026-12-16T100824.895.png",
+        "image": "shopify://shop_images/Wedding_Collection_Mobile_1.gif",
+        "mob_banner": "shopify://shop_images/Wedding_Collection_Mobile_1.gif",
         "banner_link": "",
         "image_overlay_opacity": 0,
         "image_height": "adapt",
