@@ -425,8 +425,8 @@
           "type": "slide",
           "settings": {
             "custom_class": "",
-            "image": "shopify://shop_images/New_Year_MOB_-_BNR.jpg",
-            "mob_banner": "shopify://shop_images/New_Year_WEB_-_BNR.jpg",
+            "image": "shopify://shop_images/New_Year_WEB_-_BNR.jpg",
+            "mob_banner": "shopify://shop_images/New_Year_MOB_-_BNR.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
